@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.viennaexplorer.viennaexplorer.BookingController">
+   <children>
+      <VBox prefHeight="350.0" prefWidth="400.0" spacing="12.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+         <children>
+            <Label text="Booking Request">
+               <font>
+                  <Font name="Arial Bold" size="24.0" />
+               </font>
+            </Label>
+            <Separator prefWidth="200.0" />
+            <Label text="Selected article:">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <TextArea fx:id="articleArea" editable="false" minHeight="35.0" prefHeight="35.0" prefWidth="200.0" wrapText="true" />
+            <Label text="Article link: ">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <TextArea fx:id="linkArea" editable="false" minHeight="35.0" prefHeight="35.0" prefWidth="200.0" wrapText="true" />
+            <Label text="Room number *">
+               <font>
+                  <Font name="Arial Bold" size="15.0" />
+               </font>
+            </Label>
+            <TextField fx:id="roomNumberField" minHeight="40.0" prefHeight="40.0" promptText="Enter room number" />
+            <Label text="Comment (optional) ">
+               <font>
+                  <Font name="System Bold" size="16.0" />
+               </font>
+            </Label>
+            <TextArea fx:id="commentArea" minHeight="60.0" prefWidth="200.0" promptText="Enter comment" wrapText="true" />
+            <Separator prefWidth="200.0" />
+            <Button fx:id="bookingButton" mnemonicParsing="false" onAction="#sendBooking" prefHeight="38.0" prefWidth="160.0" text="Send Booking">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+         </children></VBox>
+   </children>
+</AnchorPane>
