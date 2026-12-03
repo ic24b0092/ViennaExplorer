@@ -5,7 +5,7 @@ import java.net.Socket;
 import java.io.OutputStream;
 
 public class BookingClient {
-    public void sendBooking(GuestBooking booking) {
+    public boolean sendBooking(GuestBooking booking) {
 
         try (Socket client = new Socket("localhost", 4711)) {
             System.out.println("Connected to server. ");
@@ -20,11 +20,13 @@ public class BookingClient {
             System.out.println("Booking sent. ");
 
 
-
         } catch (IOException e) {
             System.out.println("Connection error: " + e.getMessage());
+            return false;
 
         }
+
+        return true;
 
     }
 }
